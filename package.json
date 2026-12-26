@@ -1,0 +1,28 @@
+{
+  "name": "ultimate-mahjong",
+  "version": "1.0.0",
+  "description": "Ultimate Mahjong \u2014 a cross-platform four-player Mahjong game with pluggable regional rulesets (Hong Kong, Riichi, Sichuan, American), AI opponents, hotseat and online multiplayer.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server/server.js",
+    "serve": "node server/server.js --port 8080",
+    "app": "node tools/launcher.js",
+    "test": "node --test",
+    "bench": "node tools/bench.mjs",
+    "verify:shanten": "node tools/verify-shanten.mjs",
+    "art": "node tools/tile-sheet.mjs tools/out/tile-sheet.svg",
+    "verify:art": "node tools/verify-art.mjs tools/out/tile-sheet.png"
+  },
+  "keywords": [
+    "mahjong",
+    "riichi",
+    "game",
+    "engine",
+    "pwa"
+  ],
+  "license": "MIT"
+}

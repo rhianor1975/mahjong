@@ -1,0 +1,473 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="884" viewBox="0 0 650 884">
+  <rect width="650" height="884" fill="#0c3a2c"/>
+  <g transform="translate(10 10)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="34" text-anchor="middle" font-size="30" class="tile-glyph"
+      fill="#1a1a1a">一</text><text x="30" y="70" text-anchor="middle" font-size="26" class="tile-glyph"
+      fill="#c0392b">萬</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">1m</text>
+  </g>
+  <g transform="translate(80 10)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="34" text-anchor="middle" font-size="30" class="tile-glyph"
+      fill="#1a1a1a">二</text><text x="30" y="70" text-anchor="middle" font-size="26" class="tile-glyph"
+      fill="#c0392b">萬</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">2m</text>
+  </g>
+  <g transform="translate(150 10)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="34" text-anchor="middle" font-size="30" class="tile-glyph"
+      fill="#1a1a1a">三</text><text x="30" y="70" text-anchor="middle" font-size="26" class="tile-glyph"
+      fill="#c0392b">萬</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">3m</text>
+  </g>
+  <g transform="translate(220 10)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="34" text-anchor="middle" font-size="30" class="tile-glyph"
+      fill="#1a1a1a">四</text><text x="30" y="70" text-anchor="middle" font-size="26" class="tile-glyph"
+      fill="#c0392b">萬</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">4m</text>
+  </g>
+  <g transform="translate(290 10)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="34" text-anchor="middle" font-size="30" class="tile-glyph"
+      fill="#1a1a1a">五</text><text x="30" y="70" text-anchor="middle" font-size="26" class="tile-glyph"
+      fill="#c0392b">萬</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">5m</text>
+  </g>
+  <g transform="translate(360 10)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="34" text-anchor="middle" font-size="30" class="tile-glyph"
+      fill="#1a1a1a">六</text><text x="30" y="70" text-anchor="middle" font-size="26" class="tile-glyph"
+      fill="#c0392b">萬</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">6m</text>
+  </g>
+  <g transform="translate(430 10)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="34" text-anchor="middle" font-size="30" class="tile-glyph"
+      fill="#1a1a1a">七</text><text x="30" y="70" text-anchor="middle" font-size="26" class="tile-glyph"
+      fill="#c0392b">萬</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">7m</text>
+  </g>
+  <g transform="translate(500 10)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="34" text-anchor="middle" font-size="30" class="tile-glyph"
+      fill="#1a1a1a">八</text><text x="30" y="70" text-anchor="middle" font-size="26" class="tile-glyph"
+      fill="#c0392b">萬</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">8m</text>
+  </g>
+  <g transform="translate(570 10)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="34" text-anchor="middle" font-size="30" class="tile-glyph"
+      fill="#1a1a1a">九</text><text x="30" y="70" text-anchor="middle" font-size="26" class="tile-glyph"
+      fill="#c0392b">萬</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">9m</text>
+  </g>
+  <g transform="translate(10 118)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g>
+    <path d="M8 72 C20 66, 40 66, 52 72" fill="none" stroke="#1f7a4d" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M18 68 Q14 60 20 58" fill="none" stroke="#1f7a4d" stroke-width="1.6"/>
+    <path d="M40 70 Q44 62 39 60" fill="none" stroke="#1f7a4d" stroke-width="1.6"/>
+    <ellipse cx="30" cy="50" rx="13" ry="17" fill="#1f7a4d"/>
+    <ellipse cx="30" cy="52" rx="8" ry="11" fill="#7ecfa4" opacity="0.75"/>
+    <path d="M30 66 L38 84 L30 78 L22 84 Z" fill="#2f6fbf" opacity="0.85"/>
+    <circle cx="30" cy="28" r="10" fill="#1f7a4d"/>
+    <circle cx="33" cy="25" r="2.4" fill="#1a1a1a"/>
+    <path d="M38 28 L48 30 L38 33 Z" fill="#c0392b"/>
+    <path d="M22 22 Q30 14 38 22" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+  </g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">1s</text>
+  </g>
+  <g transform="translate(80 118)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><rect x="26.5" y="18" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="28.25" y="20" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="26.5" y="22.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="26.5" y="27.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="30" cy="26" r="2.916666666666667" fill="#1f7a4d"/><rect x="26.5" y="50" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="28.25" y="52" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="26.5" y="54.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="26.5" y="59.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="30" cy="58" r="2.916666666666667" fill="#1f7a4d"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">2s</text>
+  </g>
+  <g transform="translate(150 118)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><rect x="13.5" y="14" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="15.25" y="16" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="13.5" y="18.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="13.5" y="23.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="17" cy="22" r="2.916666666666667" fill="#1f7a4d"/><rect x="26.5" y="34" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="28.25" y="36" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="26.5" y="38.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="26.5" y="43.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="30" cy="42" r="2.916666666666667" fill="#1f7a4d"/><rect x="39.5" y="54" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="41.25" y="56" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="39.5" y="58.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="39.5" y="63.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="43" cy="62" r="2.916666666666667" fill="#1f7a4d"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">3s</text>
+  </g>
+  <g transform="translate(220 118)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><rect x="15.5" y="18" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="17.25" y="20" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="15.5" y="22.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="15.5" y="27.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="19" cy="26" r="2.916666666666667" fill="#1f7a4d"/><rect x="37.5" y="18" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="39.25" y="20" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="37.5" y="22.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="37.5" y="27.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="41" cy="26" r="2.916666666666667" fill="#1f7a4d"/><rect x="15.5" y="50" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="17.25" y="52" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="15.5" y="54.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="15.5" y="59.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="19" cy="58" r="2.916666666666667" fill="#1f7a4d"/><rect x="37.5" y="50" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="39.25" y="52" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="37.5" y="54.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="37.5" y="59.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="41" cy="58" r="2.916666666666667" fill="#1f7a4d"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">4s</text>
+  </g>
+  <g transform="translate(290 118)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><rect x="14.5" y="16" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="16.25" y="18" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="14.5" y="20.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="14.5" y="25.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="18" cy="24" r="2.916666666666667" fill="#1f7a4d"/><rect x="38.5" y="16" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="40.25" y="18" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="38.5" y="20.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="38.5" y="25.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="42" cy="24" r="2.916666666666667" fill="#1f7a4d"/><rect x="26.5" y="34" width="7" height="16" rx="3.5" fill="#c0392b"/><rect x="28.25" y="36" width="3.5" height="12" rx="1.75" fill="#c0392b" opacity="0.5"/><rect x="26.5" y="38.480000000000004" width="7" height="1.26" fill="#c0392b" opacity="0.85"/><rect x="26.5" y="43.92" width="7" height="1.26" fill="#c0392b" opacity="0.85"/><circle cx="30" cy="42" r="2.916666666666667" fill="#c0392b"/><rect x="14.5" y="52" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="16.25" y="54" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="14.5" y="56.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="14.5" y="61.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="18" cy="60" r="2.916666666666667" fill="#1f7a4d"/><rect x="38.5" y="52" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="40.25" y="54" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="38.5" y="56.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="38.5" y="61.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="42" cy="60" r="2.916666666666667" fill="#1f7a4d"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">5s</text>
+  </g>
+  <g transform="translate(360 118)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><rect x="15.5" y="13" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="17.25" y="15" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="15.5" y="17.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="15.5" y="22.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="19" cy="21" r="2.916666666666667" fill="#1f7a4d"/><rect x="37.5" y="13" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="39.25" y="15" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="37.5" y="17.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="37.5" y="22.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="41" cy="21" r="2.916666666666667" fill="#1f7a4d"/><rect x="15.5" y="34" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="17.25" y="36" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="15.5" y="38.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="15.5" y="43.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="19" cy="42" r="2.916666666666667" fill="#1f7a4d"/><rect x="37.5" y="34" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="39.25" y="36" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="37.5" y="38.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="37.5" y="43.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="41" cy="42" r="2.916666666666667" fill="#1f7a4d"/><rect x="15.5" y="55" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="17.25" y="57" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="15.5" y="59.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="15.5" y="64.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="19" cy="63" r="2.916666666666667" fill="#1f7a4d"/><rect x="37.5" y="55" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="39.25" y="57" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="37.5" y="59.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="37.5" y="64.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="41" cy="63" r="2.916666666666667" fill="#1f7a4d"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">6s</text>
+  </g>
+  <g transform="translate(430 118)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><rect x="14.5" y="9" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="16.25" y="11" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="14.5" y="13.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="14.5" y="18.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="18" cy="17" r="2.916666666666667" fill="#1f7a4d"/><rect x="38.5" y="9" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="40.25" y="11" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="38.5" y="13.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="38.5" y="18.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="42" cy="17" r="2.916666666666667" fill="#1f7a4d"/><rect x="14.5" y="25" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="16.25" y="27" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="14.5" y="29.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="14.5" y="34.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="18" cy="33" r="2.916666666666667" fill="#1f7a4d"/><rect x="38.5" y="25" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="40.25" y="27" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="38.5" y="29.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="38.5" y="34.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="42" cy="33" r="2.916666666666667" fill="#1f7a4d"/><rect x="14.5" y="41" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="16.25" y="43" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="14.5" y="45.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="14.5" y="50.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="18" cy="49" r="2.916666666666667" fill="#1f7a4d"/><rect x="38.5" y="41" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="40.25" y="43" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="38.5" y="45.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="38.5" y="50.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="42" cy="49" r="2.916666666666667" fill="#1f7a4d"/><rect x="26.5" y="58" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="28.25" y="60" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="26.5" y="62.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="26.5" y="67.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="30" cy="66" r="2.916666666666667" fill="#1f7a4d"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">7s</text>
+  </g>
+  <g transform="translate(500 118)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><rect x="15.5" y="7" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="17.25" y="9" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="15.5" y="11.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="15.5" y="16.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="19" cy="15" r="2.916666666666667" fill="#1f7a4d"/><rect x="37.5" y="7" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="39.25" y="9" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="37.5" y="11.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="37.5" y="16.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="41" cy="15" r="2.916666666666667" fill="#1f7a4d"/><rect x="15.5" y="23" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="17.25" y="25" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="15.5" y="27.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="15.5" y="32.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="19" cy="31" r="2.916666666666667" fill="#1f7a4d"/><rect x="37.5" y="23" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="39.25" y="25" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="37.5" y="27.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="37.5" y="32.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="41" cy="31" r="2.916666666666667" fill="#1f7a4d"/><rect x="15.5" y="39" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="17.25" y="41" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="15.5" y="43.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="15.5" y="48.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="19" cy="47" r="2.916666666666667" fill="#1f7a4d"/><rect x="37.5" y="39" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="39.25" y="41" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="37.5" y="43.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="37.5" y="48.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="41" cy="47" r="2.916666666666667" fill="#1f7a4d"/><rect x="15.5" y="55" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="17.25" y="57" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="15.5" y="59.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="15.5" y="64.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="19" cy="63" r="2.916666666666667" fill="#1f7a4d"/><rect x="37.5" y="55" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="39.25" y="57" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="37.5" y="59.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="37.5" y="64.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="41" cy="63" r="2.916666666666667" fill="#1f7a4d"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">8s</text>
+  </g>
+  <g transform="translate(570 118)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><rect x="14.5" y="12" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="16.25" y="14" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="14.5" y="16.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="14.5" y="21.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="18" cy="20" r="2.916666666666667" fill="#1f7a4d"/><rect x="26.5" y="12" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="28.25" y="14" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="26.5" y="16.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="26.5" y="21.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="30" cy="20" r="2.916666666666667" fill="#1f7a4d"/><rect x="38.5" y="12" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="40.25" y="14" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="38.5" y="16.48" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="38.5" y="21.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="42" cy="20" r="2.916666666666667" fill="#1f7a4d"/><rect x="14.5" y="34" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="16.25" y="36" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="14.5" y="38.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="14.5" y="43.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="18" cy="42" r="2.916666666666667" fill="#1f7a4d"/><rect x="26.5" y="34" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="28.25" y="36" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="26.5" y="38.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="26.5" y="43.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="30" cy="42" r="2.916666666666667" fill="#1f7a4d"/><rect x="38.5" y="34" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="40.25" y="36" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="38.5" y="38.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="38.5" y="43.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="42" cy="42" r="2.916666666666667" fill="#1f7a4d"/><rect x="14.5" y="56" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="16.25" y="58" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="14.5" y="60.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="14.5" y="65.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="18" cy="64" r="2.916666666666667" fill="#1f7a4d"/><rect x="26.5" y="56" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="28.25" y="58" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="26.5" y="60.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="26.5" y="65.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="30" cy="64" r="2.916666666666667" fill="#1f7a4d"/><rect x="38.5" y="56" width="7" height="16" rx="3.5" fill="#1f7a4d"/><rect x="40.25" y="58" width="3.5" height="12" rx="1.75" fill="#7ecfa4" opacity="0.5"/><rect x="38.5" y="60.480000000000004" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><rect x="38.5" y="65.92" width="7" height="1.26" fill="#1f7a4d" opacity="0.85"/><circle cx="42" cy="64" r="2.916666666666667" fill="#1f7a4d"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">9s</text>
+  </g>
+  <g transform="translate(10 226)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><circle cx="30" cy="42" r="11" fill="none" stroke="#2f6fbf" stroke-width="3.2"/><circle cx="30" cy="42" r="5.720000000000001" fill="none" stroke="#2f6fbf" stroke-width="1.4300000000000002"/><circle cx="30" cy="42" r="2.2" fill="#2f6fbf"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">1p</text>
+  </g>
+  <g transform="translate(80 226)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><circle cx="30" cy="26" r="8" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="30" cy="26" r="4.16" fill="none" stroke="#2f6fbf" stroke-width="1.04"/><circle cx="30" cy="26" r="1.6" fill="#2f6fbf"/><circle cx="30" cy="58" r="8" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="30" cy="58" r="4.16" fill="none" stroke="#2f6fbf" stroke-width="1.04"/><circle cx="30" cy="58" r="1.6" fill="#2f6fbf"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">2p</text>
+  </g>
+  <g transform="translate(150 226)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><circle cx="17" cy="22" r="7.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="17" cy="22" r="3.9000000000000004" fill="none" stroke="#2f6fbf" stroke-width="0.9750000000000001"/><circle cx="17" cy="22" r="1.5" fill="#2f6fbf"/><circle cx="30" cy="42" r="7.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="30" cy="42" r="3.9000000000000004" fill="none" stroke="#2f6fbf" stroke-width="0.9750000000000001"/><circle cx="30" cy="42" r="1.5" fill="#2f6fbf"/><circle cx="43" cy="62" r="7.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="43" cy="62" r="3.9000000000000004" fill="none" stroke="#2f6fbf" stroke-width="0.9750000000000001"/><circle cx="43" cy="62" r="1.5" fill="#2f6fbf"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">3p</text>
+  </g>
+  <g transform="translate(220 226)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><circle cx="19" cy="26" r="7.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="19" cy="26" r="3.9000000000000004" fill="none" stroke="#2f6fbf" stroke-width="0.9750000000000001"/><circle cx="19" cy="26" r="1.5" fill="#2f6fbf"/><circle cx="41" cy="26" r="7.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="41" cy="26" r="3.9000000000000004" fill="none" stroke="#2f6fbf" stroke-width="0.9750000000000001"/><circle cx="41" cy="26" r="1.5" fill="#2f6fbf"/><circle cx="19" cy="58" r="7.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="19" cy="58" r="3.9000000000000004" fill="none" stroke="#2f6fbf" stroke-width="0.9750000000000001"/><circle cx="19" cy="58" r="1.5" fill="#2f6fbf"/><circle cx="41" cy="58" r="7.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="41" cy="58" r="3.9000000000000004" fill="none" stroke="#2f6fbf" stroke-width="0.9750000000000001"/><circle cx="41" cy="58" r="1.5" fill="#2f6fbf"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">4p</text>
+  </g>
+  <g transform="translate(290 226)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><circle cx="18" cy="24" r="7" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="18" cy="24" r="3.64" fill="none" stroke="#2f6fbf" stroke-width="0.91"/><circle cx="18" cy="24" r="1.4000000000000001" fill="#2f6fbf"/><circle cx="42" cy="24" r="7" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="42" cy="24" r="3.64" fill="none" stroke="#2f6fbf" stroke-width="0.91"/><circle cx="42" cy="24" r="1.4000000000000001" fill="#2f6fbf"/><circle cx="30" cy="42" r="7" fill="none" stroke="#c0392b" stroke-width="2.2"/><circle cx="30" cy="42" r="3.64" fill="none" stroke="#c0392b" stroke-width="0.91"/><circle cx="30" cy="42" r="1.4000000000000001" fill="#c0392b"/><circle cx="18" cy="60" r="7" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="18" cy="60" r="3.64" fill="none" stroke="#2f6fbf" stroke-width="0.91"/><circle cx="18" cy="60" r="1.4000000000000001" fill="#2f6fbf"/><circle cx="42" cy="60" r="7" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="42" cy="60" r="3.64" fill="none" stroke="#2f6fbf" stroke-width="0.91"/><circle cx="42" cy="60" r="1.4000000000000001" fill="#2f6fbf"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">5p</text>
+  </g>
+  <g transform="translate(360 226)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><circle cx="19" cy="21" r="6.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="19" cy="21" r="3.38" fill="none" stroke="#2f6fbf" stroke-width="0.845"/><circle cx="19" cy="21" r="1.3" fill="#2f6fbf"/><circle cx="41" cy="21" r="6.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="41" cy="21" r="3.38" fill="none" stroke="#2f6fbf" stroke-width="0.845"/><circle cx="41" cy="21" r="1.3" fill="#2f6fbf"/><circle cx="19" cy="42" r="6.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="19" cy="42" r="3.38" fill="none" stroke="#2f6fbf" stroke-width="0.845"/><circle cx="19" cy="42" r="1.3" fill="#2f6fbf"/><circle cx="41" cy="42" r="6.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="41" cy="42" r="3.38" fill="none" stroke="#2f6fbf" stroke-width="0.845"/><circle cx="41" cy="42" r="1.3" fill="#2f6fbf"/><circle cx="19" cy="63" r="6.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="19" cy="63" r="3.38" fill="none" stroke="#2f6fbf" stroke-width="0.845"/><circle cx="19" cy="63" r="1.3" fill="#2f6fbf"/><circle cx="41" cy="63" r="6.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="41" cy="63" r="3.38" fill="none" stroke="#2f6fbf" stroke-width="0.845"/><circle cx="41" cy="63" r="1.3" fill="#2f6fbf"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">6p</text>
+  </g>
+  <g transform="translate(430 226)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><circle cx="18" cy="17" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="18" cy="17" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="18" cy="17" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="42" cy="17" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="42" cy="17" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="42" cy="17" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="18" cy="33" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="18" cy="33" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="18" cy="33" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="42" cy="33" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="42" cy="33" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="42" cy="33" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="18" cy="49" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="18" cy="49" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="18" cy="49" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="42" cy="49" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="42" cy="49" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="42" cy="49" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="30" cy="66" r="6.5" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="30" cy="66" r="3.38" fill="none" stroke="#2f6fbf" stroke-width="0.845"/><circle cx="30" cy="66" r="1.3" fill="#2f6fbf"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">7p</text>
+  </g>
+  <g transform="translate(500 226)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><circle cx="19" cy="15" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="19" cy="15" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="19" cy="15" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="41" cy="15" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="41" cy="15" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="41" cy="15" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="19" cy="31" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="19" cy="31" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="19" cy="31" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="41" cy="31" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="41" cy="31" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="41" cy="31" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="19" cy="47" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="19" cy="47" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="19" cy="47" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="41" cy="47" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="41" cy="47" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="41" cy="47" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="19" cy="63" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="19" cy="63" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="19" cy="63" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="41" cy="63" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="41" cy="63" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="41" cy="63" r="1.2000000000000002" fill="#2f6fbf"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">8p</text>
+  </g>
+  <g transform="translate(570 226)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <g><circle cx="18" cy="20" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="18" cy="20" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="18" cy="20" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="30" cy="20" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="30" cy="20" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="30" cy="20" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="42" cy="20" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="42" cy="20" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="42" cy="20" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="18" cy="42" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="18" cy="42" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="18" cy="42" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="30" cy="42" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="30" cy="42" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="30" cy="42" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="42" cy="42" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="42" cy="42" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="42" cy="42" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="18" cy="64" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="18" cy="64" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="18" cy="64" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="30" cy="64" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="30" cy="64" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="30" cy="64" r="1.2000000000000002" fill="#2f6fbf"/><circle cx="42" cy="64" r="6" fill="none" stroke="#2f6fbf" stroke-width="2.2"/><circle cx="42" cy="64" r="3.12" fill="none" stroke="#2f6fbf" stroke-width="0.8"/><circle cx="42" cy="64" r="1.2000000000000002" fill="#2f6fbf"/></g>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">9p</text>
+  </g>
+  <g transform="translate(10 334)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="56" text-anchor="middle" font-size="40" class="tile-glyph"
+        fill="#1a1a1a">東</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">E</text>
+  </g>
+  <g transform="translate(80 334)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="56" text-anchor="middle" font-size="40" class="tile-glyph"
+        fill="#1a1a1a">南</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">S</text>
+  </g>
+  <g transform="translate(150 334)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="56" text-anchor="middle" font-size="40" class="tile-glyph"
+        fill="#1a1a1a">西</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">W</text>
+  </g>
+  <g transform="translate(220 334)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="56" text-anchor="middle" font-size="40" class="tile-glyph"
+        fill="#1a1a1a">北</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">N</text>
+  </g>
+  <g transform="translate(290 334)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="56" text-anchor="middle" font-size="40" class="tile-glyph"
+      fill="#2f6fbf">白</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">P</text>
+  </g>
+  <g transform="translate(360 334)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="56" text-anchor="middle" font-size="40" class="tile-glyph"
+      fill="#1f7a4d">發</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">F</text>
+  </g>
+  <g transform="translate(430 334)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="56" text-anchor="middle" font-size="40" class="tile-glyph"
+      fill="#c0392b">中</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">C</text>
+  </g>
+  <g transform="translate(500 334)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph" fill="#c0392b">梅</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph" fill="#c0392b" opacity="0.8">花</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">f1</text>
+  </g>
+  <g transform="translate(570 334)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph" fill="#c0392b">蘭</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph" fill="#c0392b" opacity="0.8">花</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">f2</text>
+  </g>
+  <g transform="translate(10 442)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph" fill="#c0392b">菊</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph" fill="#c0392b" opacity="0.8">花</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">f3</text>
+  </g>
+  <g transform="translate(80 442)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph" fill="#c0392b">竹</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph" fill="#c0392b" opacity="0.8">花</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">f4</text>
+  </g>
+  <g transform="translate(150 442)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph" fill="#2f6fbf">春</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph" fill="#2f6fbf" opacity="0.8">季</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">s1</text>
+  </g>
+  <g transform="translate(220 442)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph" fill="#2f6fbf">夏</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph" fill="#2f6fbf" opacity="0.8">季</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">s2</text>
+  </g>
+  <g transform="translate(290 442)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph" fill="#2f6fbf">秋</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph" fill="#2f6fbf" opacity="0.8">季</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">s3</text>
+  </g>
+  <g transform="translate(360 442)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph" fill="#2f6fbf">冬</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph" fill="#2f6fbf" opacity="0.8">季</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">s4</text>
+  </g>
+  <g transform="translate(430 442)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="40" text-anchor="middle" font-size="20" class="tile-glyph" fill="#b8860b">JOKER</text><text x="30" y="66" text-anchor="middle" font-size="26" class="tile-glyph" fill="#b8860b">百搭</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">J</text>
+  </g>
+  <g transform="translate(500 442)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#1f7a4d">琴</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#1f7a4d" opacity="0.8">藝</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">a1</text>
+  </g>
+  <g transform="translate(570 442)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#1f7a4d">棋</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#1f7a4d" opacity="0.8">藝</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">a2</text>
+  </g>
+  <g transform="translate(10 550)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#1f7a4d">書</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#1f7a4d" opacity="0.8">藝</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">a3</text>
+  </g>
+  <g transform="translate(80 550)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#1f7a4d">畫</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#1f7a4d" opacity="0.8">藝</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">a4</text>
+  </g>
+  <g transform="translate(150 550)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#1f7a4d">漁</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#1f7a4d" opacity="0.8">業</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">p1</text>
+  </g>
+  <g transform="translate(220 550)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#1f7a4d">樵</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#1f7a4d" opacity="0.8">業</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">p2</text>
+  </g>
+  <g transform="translate(290 550)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#1f7a4d">耕</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#1f7a4d" opacity="0.8">業</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">p3</text>
+  </g>
+  <g transform="translate(360 550)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#1f7a4d">讀</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#1f7a4d" opacity="0.8">業</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">p4</text>
+  </g>
+  <g transform="translate(430 550)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#c0392b">堯</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#c0392b" opacity="0.8">帝</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">e1</text>
+  </g>
+  <g transform="translate(500 550)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#c0392b">舜</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#c0392b" opacity="0.8">帝</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">e2</text>
+  </g>
+  <g transform="translate(570 550)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#c0392b">禹</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#c0392b" opacity="0.8">帝</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">e3</text>
+  </g>
+  <g transform="translate(10 658)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#c0392b">湯</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#c0392b" opacity="0.8">帝</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">e4</text>
+  </g>
+  <g transform="translate(80 658)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#2f6fbf">娥</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#2f6fbf" opacity="0.8">后</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">q1</text>
+  </g>
+  <g transform="translate(150 658)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#2f6fbf">英</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#2f6fbf" opacity="0.8">后</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">q2</text>
+  </g>
+  <g transform="translate(220 658)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#2f6fbf">女</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#2f6fbf" opacity="0.8">后</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">q3</text>
+  </g>
+  <g transform="translate(290 658)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#2f6fbf">媧</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#2f6fbf" opacity="0.8">后</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">q4</text>
+  </g>
+  <g transform="translate(360 658)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#b8860b">鼠</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#b8860b" opacity="0.8">動</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">n1</text>
+  </g>
+  <g transform="translate(430 658)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#b8860b">牛</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#b8860b" opacity="0.8">動</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">n2</text>
+  </g>
+  <g transform="translate(500 658)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#b8860b">虎</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#b8860b" opacity="0.8">動</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">n3</text>
+  </g>
+  <g transform="translate(570 658)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#b8860b">兔</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#b8860b" opacity="0.8">動</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">n4</text>
+  </g>
+  <g transform="translate(10 766)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#1a1a1a">人</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#1a1a1a" opacity="0.8">面</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">h1</text>
+  </g>
+  <g transform="translate(80 766)">
+    <rect class="tile-body" x="1" y="1" width="58" height="82" rx="7" fill="#d9c9a3" stroke="#b9a67c" stroke-width="1"/>
+    <rect class="tile-face" x="4" y="3" width="52" height="78" rx="5" fill="#fbf7ec"/>
+    <text x="30" y="44" text-anchor="middle" font-size="30" class="tile-glyph"
+        fill="#1a1a1a">仙</text><text x="30" y="72" text-anchor="middle" font-size="12" class="tile-glyph"
+        fill="#1a1a1a" opacity="0.8">面</text>
+    <text x="30" y="96" text-anchor="middle" font-size="11" font-family="system-ui, sans-serif" fill="#c9c3b4">h2</text>
+  </g>
+</svg>

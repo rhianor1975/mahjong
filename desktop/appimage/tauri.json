@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "linux": {
+      "appimage": {
+        "bundleMediaFramework": true,
+        "files": {
+          "/usr/share/ultimate-mahjong/fonts/NotoSans-Regular.ttf": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+          "/usr/share/ultimate-mahjong/fonts/NotoSans-Bold.ttf": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+          "/usr/share/ultimate-mahjong/fonts/LinLibertine_RB.otf": "/usr/share/fonts/opentype/linux-libertine/LinLibertine_RB.otf",
+          "/usr/share/ultimate-mahjong/fonts/LinLibertine_R.otf": "/usr/share/fonts/opentype/linux-libertine/LinLibertine_R.otf",
+          "/usr/share/ultimate-mahjong/fonts/NotoSansSymbols-Regular.ttf": "/usr/share/fonts/truetype/noto/NotoSansSymbols-Regular.ttf",
+          "/usr/share/ultimate-mahjong/fonts/NotoSansSymbols2-Regular.ttf": "/usr/share/fonts/truetype/noto/NotoSansSymbols2-Regular.ttf",
+          "/usr/share/ultimate-mahjong/fonts/NotoSansMath-Regular.ttf": "/usr/share/fonts/truetype/noto/NotoSansMath-Regular.ttf",
+          "/usr/share/ultimate-mahjong/fonts/MahjongHan.otf": "/src/desktop/src-tauri/target/appimage/fonts/MahjongHan.otf",
+          "/usr/share/ultimate-mahjong/fonts/LICENSE-noto": "/usr/share/doc/fonts-noto-core/copyright",
+          "/usr/share/ultimate-mahjong/fonts/LICENSE-noto-cjk": "/usr/share/doc/fonts-noto-cjk/copyright",
+          "/usr/share/ultimate-mahjong/fonts/LICENSE-libertine": "/usr/share/doc/fonts-linuxlibertine/copyright"
+        }
+      }
+    }
+  }
+}

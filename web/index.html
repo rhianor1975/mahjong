@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="felt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ultimate Mahjong — four-player mahjong with every regional ruleset</title>
+  <meta name="description" content="Four-player mahjong: Hong Kong, Riichi, Sichuan, American and more, with AI opponents, hotseat and online play, plus a coach that explains every move.">
+  <meta name="theme-color" content="#6d0f18">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+  <div id="app">
+    <div class="topbar" id="topbar"></div>
+
+    <section id="screen-menu" class="screen active">
+      <div class="menu" id="menu-root"></div>
+    </section>
+
+    <section id="screen-game" class="screen">
+      <div class="table-wrap" id="table-root"></div>
+    </section>
+  </div>
+
+  <noscript>
+    <p style="padding:24px;color:#fff">Ultimate Mahjong needs JavaScript to run.</p>
+  </noscript>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
